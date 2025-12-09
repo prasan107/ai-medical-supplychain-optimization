@@ -1,0 +1,29 @@
+# Core AI/ML Libraries
+pandas==2.1.4
+numpy==1.26.2
+scikit-learn==1.3.2
+
+# Deep Learning (LSTM)
+tensorflow==2.20.0
+# OR use tensorflow-cpu for smaller footprint:
+# tensorflow-cpu==2.15.0
+
+# Time Series Analysis (ARIMA)
+statsmodels==0.14.1
+
+# Network Analysis (Ripple Effect)
+networkx==3.2.1
+
+# Optimization
+scipy==1.11.4
+
+# Data Visualization (optional, for debugging)
+matplotlib==3.8.2
+
+# Utilities
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Django Integration (if not in main requirements)
+# django==4.2.8
+# djangorestframework==3.14.0
